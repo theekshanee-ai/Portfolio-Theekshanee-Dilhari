@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>Theekshanee Dilhari | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="Theekshanee Dilhari home">
+      <video autoplay muted loop playsinline aria-hidden="true">
+        <source src="Logo/logo1.mp4" type="video/mp4">
+      </video>
+      <span class="logo-fallback">TD<span>.</span></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+    </nav>
+
+    <a class="header-cta" href="mailto:your-email@example.com">Let's Talk <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <canvas class="neural-canvas" id="neuralCanvas" aria-hidden="true"></canvas>
+      <video class="hero-video" autoplay muted loop playsinline aria-hidden="true">
+        <source src="Video/bg.mp4" type="video/mp4">
+      </video>
+      <div class="hero-wash"></div>
+      <div class="hero-grid"></div>
+
+      <div class="hero-content">
+        <div class="intro-copy">
+          <p class="eyebrow"><span class="status-dot"></span> WELCOME TO MY PORTFOLIO</p>
+          <p class="greeting">Hello everyone, I'm</p>
+          <h1>Theekshanee <span>Dilhari.</span></h1>
+          <div class="role-line">I'm a <span class="typing"><span>Game Developer</span></span></div>
+          <p class="intro-description">
+            I'm a passionate Game Developer who loves creating immersive gaming experiences,
+            interactive worlds, and engaging gameplay. I combine creativity and programming
+            to turn imaginative ideas into playable experiences.
+          </p>
+
+          <div class="social-links" aria-label="Social links">
+            <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="mailto:your-email@example.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+          </div>
+
+          <div class="hero-actions">
+            <a class="primary-button" href="#projects">Explore My Work <i class="fa-solid fa-arrow-right"></i></a>
+            <a class="cv-button" href="CV/cv.jpg" download="Theekshanee_Dilhari_CV.jpg">Download CV <i class="fa-solid fa-download"></i></a>
+            <a class="text-button" href="#about">More About Me <i class="fa-solid fa-angle-down"></i></a>
+          </div>
+        </div>
+
+        <div class="portrait-wrap">
+          <div class="portrait-orbit orbit-one"></div>
+          <div class="portrait-orbit orbit-two"></div>
+          <div class="portrait-glow"></div>
+          <div class="portrait-frame">
+            <img src="picture/mypic2.png" alt="Portrait of Theekshanee Dilhari">
+          </div>
+          <div class="floating-tag tag-top"><i class="fa-solid fa-code"></i> Creative Developer</div>
+          <div class="floating-tag tag-bottom"><span></span> Turning ideas into reality</div>
+        </div>
+      </div>
+
+      <div class="hero-bottom-line"><span></span><p>CREATIVITY&nbsp; · &nbsp;CODE&nbsp; · &nbsp;INNOVATION</p><span></span></div>
+    </section>
+
+    <section class="qualities-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE ABOUT MYSELF</p>
+        <h2>What <span>defines me</span></h2>
+        <p class="section-subtitle">The mindset I bring to every idea, challenge, and project.</p>
+      </div>
+
+      <div class="quality-grid">
+        <article class="quality-card">
+          <div class="card-image"><img src="picture/des1.jpg" alt="Impact leadership"></div>
+          <div class="card-content">
+            <span class="card-number">01</span>
+            <h3>Impact Leader</h3>
+            <p>An Impact Leader inspires positive change, empowers others, and creates meaningful contributions to society through leadership, innovation, and action.</p>
+            <span class="card-accent"></span>
+          </div>
+        </article>
+
+        <article class="quality-card featured-card">
+          <div class="card-image"><img src="picture/des2.jpg" alt="Critical thinking"></div>
+          <div class="card-content">
+            <span class="card-number">02</span>
+            <h3>Critical Thinker</h3>
+            <p>A Critical Thinker analyzes information logically, evaluates different perspectives, solves problems effectively, and makes thoughtful decisions based on evidence and reasoning.</p>
+            <span class="card-accent"></span>
+          </div>
+        </article>
+
+        <article class="quality-card">
+          <div class="card-image"><img src="picture/des3.jpg" alt="Creative thinking"></div>
+          <div class="card-content">
+            <span class="card-number">03</span>
+            <h3>Creative Mind</h3>
+            <p>A Creative Mind transforms imagination into reality through innovative ideas, artistic expression, original thinking, and unique approaches to solving everyday challenges.</p>
+            <span class="card-accent"></span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="skills-section" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">MY TOOLKIT</p>
+        <h2>Skills <span>&amp; Technologies</span></h2>
+        <p class="section-subtitle">The engines, languages, and tools I use to build playable ideas.</p>
+      </div>
+
+      <div class="skill-filters" role="tablist" aria-label="Filter skills">
+        <button class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="game">Game Engines</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="code">Programming</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="design">Design</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="tools">Tools</button>
+      </div>
+
+      <div class="skill-grid">
+        <article class="skill-card" data-cat="game" style="--level:90%">
+          <div class="skill-top">
+            <div class="skill-icon"><i class="fa-brands fa-unity"></i></div>
+            <span class="skill-tag">Game Engine</span>
+          </div>
+          <h3>Unity</h3>
+          <div class="skill-meter" role="progressbar" aria-label="Unity proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"><span></span></div>
+          <p class="skill-level">Proficiency <b>90%</b></p>
+        </article>
+        <article class="skill-card" data-cat="game" style="--level:70%">
+          <div class="skill-top">
+            <div class="skill-icon"><i class="fa-solid fa-cube"></i></div>
+            <span class="skill-tag">Game Engine</span>
+          </div>
+          <h3>Unreal Engine</h3>
+          <div class="skill-meter" role="progressbar" aria-label="Unreal Engine proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70"><span></span></div>
+          <p class="skill-level">Proficiency <b>70%</b></p>
+        </article>
+        <article class="skill-card" data-cat="game" style="--level:60%">
+          <div class="skill-top">
+            <div class="skill-icon"><i class="fa-solid fa-gamepad"></i></div>
+            <span class="skill-tag">Game Engine</span>
+          </div>
+          <h3>Godot</h3>
+          <div class="skill-meter" role="progressbar" aria-label="Godot proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60"><span></span></div>
+          <p class="skill-level">Proficiency <b>60%</b></p>
+        </article>
+        <article class="skill-card" data-cat="code" style="--level:88%">
+          <div class="skill-top">
+            <div class="skill-icon"><i class="fa-solid fa-hashtag"></i></div>
+            <span class="skill-tag">Programming</span>
+          </div>
+          <h3>C#</h3>
+          <div class="skill-meter" role="progressbar" aria-label="C# proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="88"><span></span></div>
+          <p class="skill-level">Proficiency <b>88%</b></p>
+        </article>
+        <article class="skill-card" data-cat="code" style="--level:70%">
+          <div class="skill-top">
+            <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+            <span class="skill-tag">Programming</span>
+          </div>
+          <h3>C++</h3>
+          <div class="skill-meter" role="progressbar" aria-label="C++ proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70"><span></span></div>
+          <p class="skill-level">Proficiency <b>70%</b></p>
+        </article>
+        <article class="skill-card" data-cat="code" style="--level:75%">
+          <div class="skill-top">
+            <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+            <span class="skill-tag">Programming</span>
+          </div>
+          <h3>Python</h3>
+          <div class="skill-meter" role="progressbar" aria-label="Python proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75"><span></span></div>
+          <p class="skill-level">Proficiency <b>75%</b></p>
+        </article>
+        <article class="skill-card" data-cat="code" style="--level:72%">
+          <div class="skill-top">
+            <div class="skill-icon"><i class="fa-brands fa-js"></i></div>
+            <span class="skill-tag">Programming</span>
+          </div>
+          <h3>JavaScript</h3>
+          <div class="skill-meter" role="progressbar" aria-label="JavaScript proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="72"><span></span></div>
+          <p class="skill-level">Proficiency <b>72%</b></p>
+        </article>
+        <article class="skill-card" data-cat="code" style="--level:82%">
+          <div class="skill-top">
+            <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+            <span class="skill-tag">Web</span>
+          </div>
+          <h3>HTML &amp; CSS</h3>
+          <div class="skill-meter" role="progressbar" aria-label="HTML &amp; CSS proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="82"><span></span></div>
+          <p class="skill-level">Proficiency <b>82%</b></p>
+        </article>
+        <article class="skill-card" data-cat="design" style="--level:65%">
+          <div class="skill-top">
+            <div class="skill-icon"><i class="fa-solid fa-vector-square"></i></div>
+            <span class="skill-tag">3D &amp; Art</span>
+          </div>
+          <h3>Blender</h3>
+          <div class="skill-meter" role="progressbar" aria-label="Blender proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65"><span></span></div>
+          <p class="skill-level">Proficiency <b>65%</b></p>
+        </article>
+        <article class="skill-card" data-cat="design" style="--level:78%">
+          <div class="skill-top">
+            <div class="skill-icon"><i class="fa-brands fa-figma"></i></div>
+            <span class="skill-tag">UI Design</span>
+          </div>
+          <h3>Figma</h3>
+          <div class="skill-meter" role="progressbar" aria-label="Figma proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="78"><span></span></div>
+          <p class="skill-level">Proficiency <b>78%</b></p>
+        </article>
+        <article class="skill-card" data-cat="tools" style="--level:80%">
+          <div class="skill-top">
+            <div class="skill-icon"><i class="fa-brands fa-git-alt"></i></div>
+            <span class="skill-tag">Tools</span>
+          </div>
+          <h3>Git &amp; GitHub</h3>
+          <div class="skill-meter" role="progressbar" aria-label="Git &amp; GitHub proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80"><span></span></div>
+          <p class="skill-level">Proficiency <b>80%</b></p>
+        </article>
+        <article class="skill-card" data-cat="tools" style="--level:85%">
+          <div class="skill-top">
+            <div class="skill-icon"><i class="fa-solid fa-bug"></i></div>
+            <span class="skill-tag">Workflow</span>
+          </div>
+          <h3>Debugging &amp; Testing</h3>
+          <div class="skill-meter" role="progressbar" aria-label="Debugging &amp; Testing proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85"><span></span></div>
+          <p class="skill-level">Proficiency <b>85%</b></p>
+        </article>
+      </div>
+
+      <div class="skill-strip" aria-label="Soft skills">
+        <span><i class="fa-solid fa-lightbulb"></i> Problem Solving</span>
+        <span><i class="fa-solid fa-users"></i> Teamwork</span>
+        <span><i class="fa-solid fa-comments"></i> Communication</span>
+        <span><i class="fa-solid fa-bullseye"></i> Game Design Thinking</span>
+        <span><i class="fa-solid fa-rocket"></i> Fast Learner</span>
+      </div>
+    </section>
+    <section class="education-section" id="education">
+      <div class="section-heading">
+        <p class="eyebrow">MY JOURNEY</p>
+        <h2>Education <span>&amp; Learning</span></h2>
+        <p class="section-subtitle">The academic path that shapes how I think, build, and communicate.</p>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></span>
+          <div class="timeline-card">
+            <span class="timeline-badge">Currently Studying</span>
+            <h3>Bachelor of Information &amp; Communication Technology (Honours)</h3>
+            <p class="timeline-place"><i class="fa-solid fa-location-dot"></i> University of Vavuniya</p>
+            <p>Undergraduate of the BICT Honours Degree Programme, building a strong foundation in computing, software development, and modern information technology.</p>
+            <div class="timeline-tags"><span>ICT</span><span>Software Development</span><span>Problem Solving</span></div>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <span class="timeline-dot"><i class="fa-solid fa-language"></i></span>
+          <div class="timeline-card">
+            <span class="timeline-badge done">Completed</span>
+            <h3>Certified English Diploma</h3>
+            <p class="timeline-place"><i class="fa-solid fa-location-dot"></i> Sabaragamuwa University of Sri Lanka</p>
+            <p>Completed a certified diploma in English, strengthening my communication, writing, and professional presentation skills.</p>
+            <div class="timeline-tags"><span>Communication</span><span>Writing</span><span>Presentation</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="projects-section" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I'VE BUILT</p>
+        <h2>Featured <span>Projects</span></h2>
+        <p class="section-subtitle">Interactive designs you can explore right here.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-preview" data-embed="https://embed.figma.com/proto/6MWuvk1gCNHvKJK7OAXNMp/Untitled?node-id=114-2&amp;embed-host=share">
+            <div class="project-cover"><i class="fa-solid fa-mobile-screen-button"></i><span class="card-number">01</span></div>
+          </div>
+          <div class="project-body">
+            <span class="timeline-badge">UI/UX Design</span>
+            <h3>Mobile Application Design</h3>
+            <p>An interactive mobile app prototype designed in Figma, focused on clean screens, clear navigation, and a smooth user flow.</p>
+            <div class="timeline-tags"><span>Figma</span><span>UI Design</span><span>Mobile App</span><span>Prototyping</span></div>
+            <div class="project-actions">
+              <button type="button" class="project-btn ghost preview-toggle"><i class="fa-solid fa-play"></i> Quick Preview</button>
+              <a class="project-btn" href="https://www.figma.com/proto/6MWuvk1gCNHvKJK7OAXNMp/Untitled?node-id=114-2&amp;t=fze5liNQEBD2MWJP-1" target="_blank" rel="noopener noreferrer">Open Prototype <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-preview" data-embed="https://embed.figma.com/proto/m15OOTlD79TrD9gMCYjB5n/Untitled?node-id=0-1&amp;embed-host=share">
+            <div class="project-cover"><i class="fa-solid fa-laptop"></i><span class="card-number">02</span></div>
+          </div>
+          <div class="project-body">
+            <span class="timeline-badge">Web Design</span>
+            <h3>Website Design</h3>
+            <p>A website design created in Figma, with a responsive layout and an interactive prototype you can click through.</p>
+            <div class="timeline-tags"><span>Figma</span><span>Web Design</span><span>Layout</span><span>Prototyping</span></div>
+            <div class="project-actions">
+              <button type="button" class="project-btn ghost preview-toggle"><i class="fa-solid fa-play"></i> Quick Preview</button>
+              <a class="project-btn" href="https://www.figma.com/proto/m15OOTlD79TrD9gMCYjB5n/Untitled?node-id=0-1&amp;t=7EyxG5n4omdLTyXN-1" target="_blank" rel="noopener noreferrer">Open Prototype <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-preview" data-embed="https://embed.figma.com/proto/6SXh59SkmLSjXnzckNQj6p/Untitled?node-id=0-1&amp;embed-host=share">
+            <div class="project-cover"><i class="fa-solid fa-display"></i><span class="card-number">03</span></div>
+          </div>
+          <div class="project-body">
+            <span class="timeline-badge">Web Design</span>
+            <h3>Web Design Concept</h3>
+            <p>Another website design created in Figma, with a clean interface and an interactive prototype you can click through.</p>
+            <div class="timeline-tags"><span>Figma</span><span>Web Design</span><span>UI Design</span><span>Prototyping</span></div>
+            <div class="project-actions">
+              <button type="button" class="project-btn ghost preview-toggle"><i class="fa-solid fa-play"></i> Quick Preview</button>
+              <a class="project-btn" href="https://www.figma.com/proto/6SXh59SkmLSjXnzckNQj6p/Untitled?node-id=0-1&amp;t=A2NXxF33x9oXv4By-1" target="_blank" rel="noopener noreferrer">Open Prototype <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-preview">
+            <div class="project-cover"><i class="fa-solid fa-bolt"></i><span class="card-number">04</span></div>
+          </div>
+          <div class="project-body">
+            <span class="timeline-badge">Software Project</span>
+            <h3>Electricity Billing System</h3>
+            <p>A billing system project that handles electricity usage and bill calculation. Browse the full source code on GitHub.</p>
+            <div class="timeline-tags"><span>Billing System</span><span>Software Development</span><span>GitHub</span></div>
+            <div class="project-actions">
+              <a class="project-btn" href="https://github.com/theekshanee-ai/Electriciy-Billing-System" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> View on GitHub</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#home">THEEKSHANEE <span>DILHARI</span></a>
+    <p>Designed with creativity and a love for technology.</p>
+    <a href="#home" class="back-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+  </footer>
+
+  <script>
+    (() => {
+      const canvas = document.getElementById('neuralCanvas');
+      const hero = document.querySelector('.hero');
+      if (!canvas || !hero) return;
+
+      const ctx = canvas.getContext('2d');
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let width = 0, height = 0, points = [], animationId;
+      const mouse = { x: -1000, y: -1000, active: false };
+      const spacing = 105;
+      const connectionDistance = 155;
+      const mouseRadius = 190;
+
+      function resize() {
+        const rect = hero.getBoundingClientRect();
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = rect.width;
+        height = rect.height;
+        canvas.width = Math.round(width * dpr);
+        canvas.height = Math.round(height * dpr);
+        canvas.style.width = width + 'px';
+        canvas.style.height = height + 'px';
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        points = [];
+        const cols = Math.ceil(width / spacing) + 1;
+        const rows = Math.ceil(height / spacing) + 1;
+        for (let row = 0; row < rows; row++) {
+          for (let col = 0; col < cols; col++) {
+            points.push({
+              x: col * spacing + (Math.random() - .5) * 28,
+              y: row * spacing + (Math.random() - .5) * 28,
+              baseX: col * spacing,
+              baseY: row * spacing,
+              phase: Math.random() * Math.PI * 2
+            });
+          }
+        }
+      }
+
+      function draw(time = 0) {
+        ctx.clearRect(0, 0, width, height);
+        const t = time * 0.00035;
+
+        for (const point of points) {
+          let x = point.baseX + Math.sin(t + point.phase) * 5;
+          let y = point.baseY + Math.cos(t * 1.2 + point.phase) * 5;
+
+          const dx = x - mouse.x;
+          const dy = y - mouse.y;
+          const distance = Math.hypot(dx, dy);
+
+          if (mouse.active && distance < mouseRadius && distance > 0) {
+            const force = (1 - distance / mouseRadius) * 23;
+            x += (dx / distance) * force;
+            y += (dy / distance) * force;
+          }
+          point.drawX = x;
+          point.drawY = y;
+        }
+
+        // Fine blue connections between nearby nodes.
+        for (let i = 0; i < points.length; i++) {
+          for (let j = i + 1; j < points.length; j++) {
+            const a = points[i], b = points[j];
+            const dx = a.drawX - b.drawX;
+            const dy = a.drawY - b.drawY;
+            const distance = Math.hypot(dx, dy);
+            if (distance < connectionDistance) {
+              const nearMouse = mouse.active &&
+                Math.hypot((a.drawX + b.drawX) / 2 - mouse.x,
+                           (a.drawY + b.drawY) / 2 - mouse.y) < mouseRadius * 1.25;
+              const alpha = (1 - distance / connectionDistance) * (nearMouse ? .34 : .13);
+              ctx.beginPath();
+              ctx.moveTo(a.drawX, a.drawY);
+              ctx.lineTo(b.drawX, b.drawY);
+              ctx.strokeStyle = `rgba(22, 139, 255, ${alpha})`;
+              ctx.lineWidth = nearMouse ? 1.15 : .7;
+              ctx.shadowColor = nearMouse ? 'rgba(22,139,255,.55)' : 'transparent';
+              ctx.shadowBlur = nearMouse ? 7 : 0;
+              ctx.stroke();
+              ctx.shadowBlur = 0;
+            }
+          }
+        }
+
+        // Glowing nodes, brighter close to the pointer.
+        for (const point of points) {
+          const distance = Math.hypot(point.drawX - mouse.x, point.drawY - mouse.y);
+          const nearMouse = mouse.active && distance < mouseRadius;
+          const radius = nearMouse ? 2.2 : 1.25;
+          ctx.beginPath();
+          ctx.arc(point.drawX, point.drawY, radius, 0, Math.PI * 2);
+          ctx.fillStyle = nearMouse ? 'rgba(22,139,255,.95)' : 'rgba(22,139,255,.35)';
+          if (nearMouse) {
+            ctx.shadowColor = '#168BFF';
+            ctx.shadowBlur = 11;
+          }
+          ctx.fill();
+          ctx.shadowBlur = 0;
+        }
+
+        if (!reduceMotion) animationId = requestAnimationFrame(draw);
+      }
+
+      function pointerMove(event) {
+        const rect = hero.getBoundingClientRect();
+        mouse.x = event.clientX - rect.left;
+        mouse.y = event.clientY - rect.top;
+        mouse.active = true;
+      }
+      function pointerLeave() {
+        mouse.active = false;
+        mouse.x = -1000;
+        mouse.y = -1000;
+      }
+
+      hero.addEventListener('pointermove', pointerMove, { passive: true });
+      hero.addEventListener('pointerleave', pointerLeave);
+      window.addEventListener('resize', resize);
+      resize();
+      if (reduceMotion) draw(0);
+      else animationId = requestAnimationFrame(draw);
+
+      window.addEventListener('pagehide', () => {
+        if (animationId) cancelAnimationFrame(animationId);
+      }, { once: true });
+    })();
+  </script>
+
+  <script>
+    /* Skills: filter tabs + animated bars */
+    (() => {
+      const section = document.getElementById('skills');
+      if (!section) return;
+      const buttons = section.querySelectorAll('.filter-btn');
+      const cards = section.querySelectorAll('.skill-card');
+
+      buttons.forEach(btn => btn.addEventListener('click', () => {
+        buttons.forEach(b => { b.classList.toggle('active', b === btn); b.setAttribute('aria-selected', b === btn); });
+        const f = btn.dataset.filter;
+        cards.forEach(c => c.classList.toggle('is-hidden', f !== 'all' && c.dataset.cat !== f));
+      }));
+
+      if (!('IntersectionObserver' in window)) { cards.forEach(c => c.classList.add('in-view')); return; }
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in-view'); io.unobserve(e.target); } });
+      }, { threshold: .3 });
+      cards.forEach(c => io.observe(c));
+    })();
+
+    /* Nav: highlight the link of the section in view */
+    (() => {
+      const links = [...document.querySelectorAll('.main-nav a')];
+      const map = links.map(a => ({ a, el: document.querySelector(a.getAttribute('href')) })).filter(x => x.el);
+      function spy() {
+        const y = window.scrollY + 140;
+        let current = map[0];
+        map.forEach(x => { if (x.el.offsetTop <= y) current = x; });
+        if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 4) current = map[map.length - 1];
+        links.forEach(l => l.classList.toggle('active', l === current.a));
+      }
+      window.addEventListener('scroll', spy, { passive: true });
+      window.addEventListener('resize', spy);
+      spy();
+    })();
+  </script>
+
+
+  <script>
+    document.querySelectorAll('.preview-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const box = btn.closest('.project-card').querySelector('.project-preview');
+        const open = box.classList.toggle('is-open');
+        if (open && !box.querySelector('iframe')) {
+          const f = document.createElement('iframe');
+          f.src = box.dataset.embed; f.loading = 'lazy'; f.allowFullscreen = true;
+          f.title = 'Prototype preview';
+          box.appendChild(f);
+        }
+        btn.innerHTML = open ? '<i class="fa-solid fa-xmark"></i> Close Preview' : '<i class="fa-solid fa-play"></i> Quick Preview';
+      });
+    });
+  </script>
+</body>
+</html>
